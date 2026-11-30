@@ -1,0 +1,38 @@
+# Everything shown on the profile card. Fill in or change anything; `python3 card.py` rebuilds the SVGs.
+# Lines marked TODO are guesses or blanks for you to check.
+
+title = "pierre@lessard"
+
+# Each [[section]] is a block on the card. Each row is [key, value].
+# "Uptime" is filled in by card.py (time since the GitHub account was made).
+
+[[section]]
+rows = [
+  ["OS", "Windows 11, Arch Linux"],
+  ["Uptime", "auto"],
+  ["Host", "Toronto, Boston"],
+  ["Kernel", "University of Toronto"],          # TODO: program / job title
+  ["IDE", "Neovim, Claude Code"],
+  ["WM", "dwm"],
+]
+
+[[section]]
+rows = [
+  ["Languages.Programming", "Python, TypeScript, Go, C, Lua"],
+  ["Languages.Computer", "Shell, LaTeX, Racket, HTML, CSS"],
+  ["Languages.Real", "English"],                # TODO: add others
+]
+
+[[section]]
+rows = [
+  ["Hobbies.Audio", "Guitar effects, plugins"], # TODO
+  ["Hobbies.Other", "TODO"],
+]
+
+[[section]]
+header = "Contact"
+rows = [
+  ["LinkedIn", "pierre-william-lessard-47251a209"], # TODO: check, the old README's link was garbled
+  ["LeetCode", "PierreLessard"],
+  ["Email", "TODO (or delete this row)"],
+]

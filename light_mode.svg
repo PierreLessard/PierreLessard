@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" width="1005px" height="525px" font-size="16px">
+<style>
+.key {fill: #953800;}
+.value {fill: #0a3069;}
+.dots {fill: #c2cfde;}
+text, tspan {white-space: pre;}
+</style>
+<rect width="1005px" height="525px" fill="#f6f8fa" rx="15"/>
+<text fill="#24292f">
+<tspan x="15" y="30">  =|.-----------------------------.|=</tspan>
+<tspan x="15" y="50">    |   ,-.       ,-.       ,-.   |</tspan>
+<tspan x="15" y="70">    |  ( / )     ( | )     ( \ )  |</tspan>
+<tspan x="15" y="90">    |   `-'       `-'       `-'   |</tspan>
+<tspan x="15" y="110">    |  DRIVE     TONE     LEVEL   |</tspan>
+<tspan x="15" y="130">    |                             |</tspan>
+<tspan x="15" y="150">    |             (*)             |</tspan>
+<tspan x="15" y="170">    |                             |</tspan>
+<tspan x="15" y="190">    |   .---------------------.   |</tspan>
+<tspan x="15" y="210">    |   |  P L - 1            |   |</tspan>
+<tspan x="15" y="230">    |   |  O V E R D R I V E  |   |</tspan>
+<tspan x="15" y="250">    |   '---------------------'   |</tspan>
+<tspan x="15" y="270">    |                             |</tspan>
+<tspan x="15" y="290">    |                             |</tspan>
+<tspan x="15" y="310">    |           .-----.           |</tspan>
+<tspan x="15" y="330">    |          ( (===) )          |</tspan>
+<tspan x="15" y="350">    |           `-----'           |</tspan>
+<tspan x="15" y="370">    |                             |</tspan>
+<tspan x="15" y="390">    '-----------------------------'</tspan>
+<tspan x="15" y="410">        \\                   //</tspan>
+<tspan x="15" y="430">         '==== IN ===  OUT ='</tspan>
+</text>
+<text fill="#24292f">
+<tspan x="404" y="30">pierre@lessard ---------------------------------------------</tspan>
+<tspan x="404" y="50"><tspan class="dots">. </tspan><tspan class="key">OS</tspan>:<tspan class="dots"> ............................... </tspan><tspan class="value">Windows 11, Arch Linux</tspan></tspan>
+<tspan x="404" y="70"><tspan class="dots">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="dots"> ........................ </tspan><tspan class="value">8 years, 1 month, 26 days</tspan></tspan>
+<tspan x="404" y="90"><tspan class="dots">. </tspan><tspan class="key">Host</tspan>:<tspan class="dots"> .................................... </tspan><tspan class="value">Toronto, Boston</tspan></tspan>
+<tspan x="404" y="110"><tspan class="dots">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="dots"> ............................ </tspan><tspan class="value">University of Toronto</tspan></tspan>
+<tspan x="404" y="130"><tspan class="dots">. </tspan><tspan class="key">IDE</tspan>:<tspan class="dots"> ................................. </tspan><tspan class="value">Neovim, Claude Code</tspan></tspan>
+<tspan x="404" y="150"><tspan class="dots">. </tspan><tspan class="key">WM</tspan>:<tspan class="dots"> .................................................. </tspan><tspan class="value">dwm</tspan></tspan>
+<tspan x="404" y="170"><tspan class="dots">.</tspan></tspan>
+<tspan x="404" y="190"><tspan class="dots">. </tspan><tspan class="key">Languages</tspan><tspan class="dots">.</tspan><tspan class="key">Programming</tspan>:<tspan class="dots"> .... </tspan><tspan class="value">Python, TypeScript, Go, C, Lua</tspan></tspan>
+<tspan x="404" y="210"><tspan class="dots">. </tspan><tspan class="key">Languages</tspan><tspan class="dots">.</tspan><tspan class="key">Computer</tspan>:<tspan class="dots"> ...... </tspan><tspan class="value">Shell, LaTeX, Racket, HTML, CSS</tspan></tspan>
+<tspan x="404" y="230"><tspan class="dots">. </tspan><tspan class="key">Languages</tspan><tspan class="dots">.</tspan><tspan class="key">Real</tspan>:<tspan class="dots"> .................................. </tspan><tspan class="value">English</tspan></tspan>
+<tspan x="404" y="250"><tspan class="dots">.</tspan></tspan>
+<tspan x="404" y="270"><tspan class="dots">. </tspan><tspan class="key">Hobbies</tspan><tspan class="dots">.</tspan><tspan class="key">Audio</tspan>:<tspan class="dots"> ................... </tspan><tspan class="value">Guitar effects, plugins</tspan></tspan>
+<tspan x="404" y="290"><tspan class="dots">. </tspan><tspan class="key">Hobbies</tspan><tspan class="dots">.</tspan><tspan class="key">Other</tspan>:<tspan class="dots"> ...................................... </tspan><tspan class="value">TODO</tspan></tspan>
+<tspan x="404" y="330">- Contact --------------------------------------------------</tspan>
+<tspan x="404" y="350"><tspan class="dots">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="dots"> ............... </tspan><tspan class="value">pierre-william-lessard-47251a209</tspan></tspan>
+<tspan x="404" y="370"><tspan class="dots">. </tspan><tspan class="key">LeetCode</tspan>:<tspan class="dots"> .................................. </tspan><tspan class="value">PierreLessard</tspan></tspan>
+<tspan x="404" y="390"><tspan class="dots">. </tspan><tspan class="key">Email</tspan>:<tspan class="dots"> ......................... </tspan><tspan class="value">TODO (or delete this row)</tspan></tspan>
+<tspan x="404" y="430">- GitHub Stats ---------------------------------------------</tspan>
+<tspan x="404" y="450"><tspan class="dots">. </tspan><tspan class="key">Repos</tspan>:<tspan class="dots"> ................................................ </tspan><tspan class="value">22</tspan></tspan>
+<tspan x="404" y="470"><tspan class="dots">. </tspan><tspan class="key">Stars</tspan>:<tspan class="dots"> ................................................. </tspan><tspan class="value">4</tspan></tspan>
+<tspan x="404" y="490"><tspan class="dots">. </tspan><tspan class="key">Followers</tspan>:<tspan class="dots"> ............................................. </tspan><tspan class="value">4</tspan></tspan>
+<tspan x="404" y="510"><tspan class="dots">. </tspan><tspan class="key">Contributions</tspan>:<tspan class="dots"> ..................................... </tspan><tspan class="value">2,183</tspan></tspan>
+</text>
+</svg>
