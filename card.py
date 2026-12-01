@@ -5,7 +5,7 @@ import datetime as dt, json, os, subprocess, tomllib, urllib.request
 from xml.sax.saxutils import escape
 
 USER = "PierreLessard"
-WIDTH = 60          # characters in each right-hand row
+WIDTH = 70          # characters in each right-hand row
 LINE = 20           # px between rows
 THEMES = {
     "dark":  dict(bg="#161b22", text="#c9d1d9", key="#ffa657", value="#a5d6ff", dots="#616e7f"),
