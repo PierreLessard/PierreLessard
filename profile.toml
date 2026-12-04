@@ -13,7 +13,6 @@ rows = [
 [[section]]
 rows = [
   ["Languages.Programming", "TypeScript, Java, Python, C++, Rust"],
-  ["Languages.Computer", "Shell, LaTeX, Racket, HTML, CSS"],
   ["Languages.Real", "English, French"],
 ]
 
