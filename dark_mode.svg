@@ -35,7 +35,7 @@ text, tspan {white-space: pre;}
 <text fill="#c9d1d9">
 <tspan x="414" y="30">pierre@lessard -------------------------------------------------------</tspan>
 <tspan x="414" y="50"><tspan class="dots">. </tspan><tspan class="key">OS</tspan>:<tspan class="dots"> ...................... </tspan><tspan class="value">Arch Linux, macOS, Windows 11, Linux Mint</tspan></tspan>
-<tspan x="414" y="70"><tspan class="dots">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="dots"> .................................. </tspan><tspan class="value">8 years, 2 months, 3 days</tspan></tspan>
+<tspan x="414" y="70"><tspan class="dots">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="dots"> .................................. </tspan><tspan class="value">8 years, 2 months, 4 days</tspan></tspan>
 <tspan x="414" y="90"><tspan class="dots">. </tspan><tspan class="key">Host</tspan>:<tspan class="dots"> .............................................. </tspan><tspan class="value">Toronto, Boston</tspan></tspan>
 <tspan x="414" y="110"><tspan class="dots">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="dots"> ...................................... </tspan><tspan class="value">University of Toronto</tspan></tspan>
 <tspan x="414" y="130"><tspan class="dots">. </tspan><tspan class="key">IDE</tspan>:<tspan class="dots"> ..................................... </tspan><tspan class="value">Neovim, VS Code, IntelliJ</tspan></tspan>
@@ -54,6 +54,6 @@ text, tspan {white-space: pre;}
 <tspan x="414" y="430"><tspan class="dots">. </tspan><tspan class="key">Repos</tspan>:<tspan class="dots"> .......................................................... </tspan><tspan class="value">26</tspan></tspan>
 <tspan x="414" y="450"><tspan class="dots">. </tspan><tspan class="key">Stars</tspan>:<tspan class="dots"> ........................................................... </tspan><tspan class="value">5</tspan></tspan>
 <tspan x="414" y="470"><tspan class="dots">. </tspan><tspan class="key">Followers</tspan>:<tspan class="dots"> ....................................................... </tspan><tspan class="value">4</tspan></tspan>
-<tspan x="414" y="490"><tspan class="dots">. </tspan><tspan class="key">Contributions</tspan>:<tspan class="dots"> ............................................... </tspan><tspan class="value">2,511</tspan></tspan>
+<tspan x="414" y="490"><tspan class="dots">. </tspan><tspan class="key">Contributions</tspan>:<tspan class="dots"> ............................................... </tspan><tspan class="value">2,519</tspan></tspan>
 </text>
 </svg>
